@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shane-zfx.github.io/skilldex/sitemap.xml
